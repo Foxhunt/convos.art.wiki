@@ -1,20 +1,45 @@
 # Aufgabe
 Entwickeln eines Creative Tools
 
-# Ziele
- * Platform zum einfach kreativ sein
- * Zugänglichkeit
-   * Browser
-   * Finger oder Maus
-   * ein paar Minuten
-   * Langeweile
- * Haptik durch einen Physik Sandkasten
- * Personalisierbarkeit
-   * gestalterische Freiheit in Fork, Farbe und den Gesetzen der Physik
- * Gemeinschaftsgefühl durch collaborative Funktionen (kollektive Gestaltung)
- * Effekte und Funktionen sollen Freude bringen. (Feuerwerk, staunen, Einfache Bedienung)
- * Freies konfigurieren des Sandkasten durch den Besitzer
-   * ein bisschen Gott spielen
+# Ziel
+Platform zum **einfach kreativ sein**
+
+# Eigenschaften
+### Zugänglich
+* Browser
+* Finger oder Maus
+* ein paar Minuten
+* Langeweile
+
+***
+
+### Kollaborativ
+* kollektive Gestaltung
+* gemeinsam spielen, malen
+
+***
+
+### Inspierierend
+* Effekte und Funktionen sollen zum Staunen bringen. (Feuerwerk)  
+* Unverhersehbarkeit durch Physik
+
+***
+
+### Frei (Personalisierbar)
+* gestalterische Freiheit in
+  * Form
+  * Farbe
+  * Gesetzen der Physik
+* Freies konfigurieren des Sandkasten durch den Besitzer
+  * ein bisschen Gott spielen
+
+***
+
+### Haptisch
+* durch Physik Sandkasten
+* Textur auf der Leinwand
+
+***
  
 # MVP
  * canvas separation
@@ -25,3 +50,4 @@ Entwickeln eines Creative Tools
 
 # Slogan
 **Think inside the box or don't. I don't care. It's yours.**
+***
