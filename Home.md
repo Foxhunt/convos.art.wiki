@@ -51,3 +51,7 @@ Platform zum **einfach kreativ sein**
 # Slogan
 **Think inside the box or don't. I don't care. It's yours.**
 ***
+
+# Names
+* Convos
+* Convas
