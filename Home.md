@@ -21,7 +21,7 @@ Platform zum **einfach kreativ sein**
 
 ### Inspierierend
 * Effekte und Funktionen sollen zum Staunen bringen. (Feuerwerk)  
-* Unverhersehbarkeit durch Physik
+* Unvorhersehbarkeit durch Physik
 
 ***
 
