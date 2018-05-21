@@ -25,7 +25,7 @@ Platform zum **einfach kreativ sein**
 
 ***
 
-### Frei (Personalisierbar)
+### Personalisierbar
 * gestalterische Freiheit in
   * Form
   * Farbe
@@ -38,6 +38,7 @@ Platform zum **einfach kreativ sein**
 ### Haptisch
 * durch Physik Sandkasten
 * Textur auf der Leinwand
+* vibration bei Berührung Kollision
 
 ***
  
