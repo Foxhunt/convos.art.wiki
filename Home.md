@@ -5,6 +5,7 @@ Entwickeln eines Creative Tools
 Platform zum **einfach kreativ sein**
 
 Eine Platform auf der mit einfachen Mitteln, interessante und inspirierende Bilder entstehen sollen.
+
 Durch eine Physik Sandbox wird der Zufalls Teil des Entstehungsprozesses.
 Der Maler hat die Wahl Kontrolle über den Prozess zu behalten oder es dem Zufall zu überlassen.
 Dabei muss er sich nicht endgültig entscheiden, sondern kann zu jedem Zeitpunkt die Kontrolle übernehmen oder loslassen.
@@ -30,6 +31,11 @@ Um einen einfachen und spontanen Zugang zu ermöglichen wird die Anwendung in Fo
 ***
 
 ### Kollaborativ
+
+Das malen in Convos soll nicht in isolation geschehen.
+
+Convos ist darauf ausgelegt gemeinsam mit anderen eine Leinwand zu gestalten.
+
 * kollektive Gestaltung
 * gemeinsam spielen, malen
 
