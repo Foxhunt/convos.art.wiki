@@ -32,18 +32,26 @@ Um einen einfachen und spontanen Zugang zu ermöglichen wird die Anwendung in Fo
 
 ### Kollaborativ
 
-Das malen in Convos soll nicht in isolation geschehen.
+Die beste Form Convos zu benutzen ist zusammen mit anderen.
 
-Convos ist darauf ausgelegt gemeinsam mit anderen eine Leinwand zu gestalten.
+Convos erlaubt es eine Leinwand mit anderen zu teilen. Der Link zu einem Raum oder nur sein Name lassen sich einfach über eine Textnachricht teilen. Dadurch können zwei oder mehr Personen auf eine Leinwand malen und gestalten. Die zusätzlichen Pinsel auf der Leinwand erhöhen den Anteil den der Zufallen zum Bild beiträgt. Es finden mehr Kollisionen statt, es werden verschiedene Farben benutzt und es werden unterschiedliche Formen benutzt.
 
-* kollektive Gestaltung
-* gemeinsam spielen, malen
+Dadurch wird das malen zu einem gemeinsamen Erlebnis. Es entstehen Konversationen, Konflikte und neue Kreationen. 
 
 ***
 
 ### Inspierierend
-* Effekte und Funktionen sollen zum Staunen bringen. (Feuerwerk)  
-* Unvorhersehbarkeit durch Physik
+
+Convos soll mit seinen grellen Farben und Effekten inspirieren und zum staunen bringen.
+
+Die Leinwand ist eine Physik Sandkasten, wie jeder Sandkasten ist auch Convos ein Ort an dem gespielt wird. 
+
+Pinsel und Partikel sind Teil dieser Welt. 
+Kollisionen erzeugen Partikel, ändern die Richtung einer Bewegung und die Größe eines Pinsels. Partikel erzeugen neue Kollisionen, beschleunigen Pinsel und zeichnen Formen die den Streifen eines Feuerwerks ähneln.
+
+Die Kombination dieser Effekte geben der Leinwand ein unvorhersehbares Eigenleben. Die Maler können dadurch loslassen und die Kontrolle an den Zufall abgeben. Das loslassen und zusehen schafft Freiraum in den Gedanken und macht Platz für neues. Gesehenes kann sich in diesem Freiraum entfalten, neue Ideen entstehen. Die Ideen können auf der Leinwand umgesetzt oder in andere Aktivitäten übersetzt werden.
+
+Ziel von Convos ist nicht die Erschaffung eines Kunstwerks, sondern die Anregung und Inspiration des Geistes.
 
 ***
 
