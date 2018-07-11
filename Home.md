@@ -2,20 +2,20 @@
 Entwickeln eines Creative Tools
 
 # Ziel
-Platform zum **einfach kreativ sein**
 
-Eine Platform auf der mit einfachen Mitteln, interessante und inspirierende Bilder entstehen sollen.
+Convos, eine Web-Anwendung zum **einfach kreativ sein**.
 
-Durch eine Physik Sandbox wird der Zufalls Teil des Entstehungsprozesses.
-Der Maler hat die Wahl Kontrolle über den Prozess zu behalten oder es dem Zufall zu überlassen.
-Dabei muss er sich nicht endgültig entscheiden, sondern kann zu jedem Zeitpunkt die Kontrolle übernehmen oder loslassen.
+Die Anwendung ermöglicht es dem Nutzer mit einfachen Mitteln, interessante und inspirierende Bilder zu erstellen.
 
-Die Kreation eines Bildes kann individuell oder in einer Kollaboration geschehen, hier liegt die Entscheidung wieder beim Maler.
+Durch eine Physik Sandbox wird der Zufall Teil des Entstehungsprozesses. Dem Maler steht es frei Kontrolle über diesen Prozess zu behalten oder sie dem Zufall zu überlassen. Dabei muss er sich nicht endgültig entscheiden, sondern kann zu jedem Zeitpunkt Kontrolle übernehmen oder abgeben.
 
-Convos ist in Räume aufgeteilt, jeder Raum besitzt seine eigene Leinwand.
-Ein Raum kann über die Hauptseite oder eine URL betreten werden.
+Die Kreation eines Bildes kann individuell oder kollaborativ geschehen, hier liegt die Entscheidung wieder beim Maler.
+
+Convos ist in Räume aufgeteilt, jeder Raum besitzt seine eigene Leinwand. Ein Raum kann über die Hauptseite oder eine URL betreten werden.
 
 [https://convos.now.sh/room/<Raum_Name>](https://convos.now.sh/room/<Raum_Name>)
+
+Bei einer Kollaboration teilen sich alle Maler die Leinwand eines Raums. Dabei treten sie in eine ständige Konversation zwischen einander und dem Zufall.
 
 Dem Maler steht es frei welchen namen er seinem Raum gibt und ob er den Namen an andere Maler weiter gibt.
 
