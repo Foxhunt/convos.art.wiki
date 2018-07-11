@@ -20,6 +20,11 @@ Dem Maler steht es frei welchen namen er seinem Raum gibt und ob er den Namen an
 
 # Eigenschaften
 ### Zugänglich
+
+Eine niedrige Einstiegsschwelle soll den Zugang zur vereinfachen. 
+
+Um an Convos teilzunehmen sind lediglich ein Browser, ein Finger oder eine Maus, ein paar Minuten Zeit und etwas Langeweile notwendig. Die Anwendung soll in viele Situationen und an allen erdenklichen Orten eingesetzt werden können.
+Auf Reisen im Bus, der Bahn oder im Auto. 
 * Browser
 * Finger oder Maus
 * ein paar Minuten
