@@ -56,6 +56,13 @@ Ziel von Convos ist nicht die Erschaffung eines Kunstwerks, sondern die Anregung
 ***
 
 ### Personalisierbar
+
+Der Nutzer steht bei Convos im Mittelpunkt, er soll seine Kreativität voll ausleben können.
+
+Dazu bietet Convos einige Möglichkeiten seine Erfahrung zu Personalisieren. Aktuell kann der User nur Form und Farbe seines Pinsels bestimmen. Auf Mobilgeräten hat er zusätzlich noch die Möglichkeit durch neigen seines Geräts Stärke und Richtung der Schwerkraft zu manipulieren. Außerdem kann die Füllung des Pinsels durch ein Bild ersetzt werden, welches an alle anderen Teilnehmer übertragen wird.
+
+Weitere Optionen zum Personalisieren sind denkbar. Dazu gehören weitere Formen, freie Farbauswahl über Eingabe von RGB-Werten, steuern der Leinwandgröße, beschränken der Teilnehmeranzahl oder 
+
 * gestalterische Freiheit in
   * Form
   * Farbe
