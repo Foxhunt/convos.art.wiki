@@ -61,21 +61,17 @@ Der Nutzer steht bei Convos im Mittelpunkt, er soll seine Kreativität voll ausl
 
 Dazu bietet Convos einige Möglichkeiten seine Erfahrung zu Personalisieren. Aktuell kann der User nur Form und Farbe seines Pinsels bestimmen. Auf Mobilgeräten hat er zusätzlich noch die Möglichkeit durch neigen seines Geräts Stärke und Richtung der Schwerkraft zu manipulieren. Außerdem kann die Füllung des Pinsels durch ein Bild ersetzt werden, welches an alle anderen Teilnehmer übertragen wird.
 
-Weitere Optionen zum Personalisieren sind denkbar. Dazu gehören weitere Formen, freie Farbauswahl über Eingabe von RGB-Werten, steuern der Leinwandgröße, beschränken der Teilnehmeranzahl oder 
+Weitere Optionen zum Personalisieren sind denkbar. Dazu gehören weitere Formen, freie Farbauswahl über Eingabe von RGB-Werten, steuern der Leinwandgröße, beschränken der Teilnehmeranzahl oder freies Mappen von Physik Eigenschaften auf Visuellen Output.
 
-* gestalterische Freiheit in
-  * Form
-  * Farbe
-  * Gesetzen der Physik
-* Freies konfigurieren des Sandkasten durch den Besitzer
-  * ein bisschen Gott spielen
+Ziel ist so viele Einstellungsmöglichkeiten wie möglich in die Hände des Nutzers zu geben um ihn ein bisschen Gott spielen zu lassen.
 
 ***
 
 ### Haptisch
-* durch Physik Sandkasten
-* Textur auf der Leinwand
-* vibration bei Berührung Kollision
+
+Der Umgang mit einem Convos Pinsel soll sich gewohnt und natürlich anfühlen.
+
+Aktuell wird dieser Effekt lediglich durch den Einsatz einer Physik Engine erzielt. Weitere Möglichkeiten um Haptik zu erzeugen wären Töne und Vibrationen bei Kollisionen von Pinsel mit der Umwelt, oder eine Textur auf der Leinwand.
 
 ***
  
