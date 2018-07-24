@@ -53,6 +53,8 @@ Die Kombination dieser Effekte geben der Leinwand ein unvorhersehbares Eigenlebe
 
 Ziel von Convos ist nicht die Erschaffung eines Kunstwerks, sondern die Anregung und Inspiration des Geistes.
 
+![Particle](https://i.imgur.com/8y2P584.png)
+
 ***
 
 ### Personalisierbar
@@ -64,6 +66,8 @@ Dazu bietet Convos einige Möglichkeiten seine Erfahrung zu Personalisieren. Akt
 Weitere Optionen zum Personalisieren sind denkbar. Dazu gehören weitere Formen, freie Farbauswahl über Eingabe von RGB-Werten, steuern der Leinwandgröße, beschränken der Teilnehmeranzahl oder freies Mappen von Physik Eigenschaften auf Visuellen Output.
 
 Ziel ist so viele Einstellungsmöglichkeiten wie möglich in die Hände des Nutzers zu geben um ihn ein bisschen Gott spielen zu lassen.
+
+![GUI](https://i.imgur.com/rm0ideM.jpg)
 
 ***
 
