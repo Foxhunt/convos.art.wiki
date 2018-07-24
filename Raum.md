@@ -6,9 +6,9 @@ Ein Raum kann von jedem Benutzer erstellt oder betreten werden, dabei gibt es ak
 
 Es können beliebig viele Nutzer in einem Raum sein.
 
-Den Raum durch seinen Ersteller konfigurierbar zu machen ist denkbar
+Den Raum durch seinen Ersteller konfigurierbar zu machen wäre ein nächster Schritt.
 
-Darunter:
+Dabei könnten folgende Eigenschaften konfiguriert werden:
 * Zugang (offen, privat, eingeladen)
 * Physik (Schwerkraft)
 * Individualisierung der Gäste
