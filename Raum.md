@@ -1,4 +1,5 @@
 # Raum
+![wasd](https://i.imgur.com/vx0Rhrk.png)
 ### Beschreibung
 Ort an dem sich Nutzer eine Leinwand teilen.
 
