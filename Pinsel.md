@@ -1,4 +1,5 @@
 # Pinsel
+![Pinsel](https://i.imgur.com/Ymtkqdw.png)
 ### Beschreibung
 Der Pinsel(Brush) ist das Werkzeug mit dem der Nutzer auf der Leinwand malt.
 
