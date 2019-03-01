@@ -13,7 +13,7 @@ Die Kreation eines Bildes kann individuell oder kollaborativ geschehen, hier lie
 
 Convos ist in Räume aufgeteilt, jeder Raum besitzt seine eigene Leinwand. Ein Raum kann über die Hauptseite oder eine URL betreten werden.
 
-[https://convos.now.sh/room/<Raum_Name>](https://convos.now.sh/room/<Raum_Name>)
+[https://convos.art/room/<Raum_Name>](https://convos.art/room/Raum_Name)
 
 Bei einer Kollaboration teilen sich alle Maler die Leinwand eines Raums. Dabei treten sie in eine ständige Konversation zwischen einander und dem Zufall.
 
