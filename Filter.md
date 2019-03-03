@@ -1,10 +1,12 @@
 * für Visuelle Effekte
-* einfach und universell am/aus
+* einfach und universell an/aus
 * Alpha, Pixel , Beispiele
 
 # Filter
 
 ### Beschreibung
+
+Filter 
 
 ### Aufgabe
 
