@@ -1,5 +1,5 @@
 * für Visuelle Effekte
-* universell
+* einfach und universell am/aus
 * Alpha, Pixel , Beispiele
 
 # Filter
