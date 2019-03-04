@@ -1,7 +1,8 @@
-# Aufgabe
+# Home
+## Aufgabe
 Entwickeln eines Creative Tools
 
-# Ziel
+## Ziel
 
 Convos, eine Web-Anwendung zum **einfach kreativ sein**.
 
@@ -19,7 +20,7 @@ Bei einer Kollaboration teilen sich alle Maler die Leinwand eines Raums. Dabei t
 
 Dem Maler steht es frei welchen namen er seinem Raum gibt und ob er den Namen an andere Maler weiter gibt.
 
-# Eigenschaften
+## Eigenschaften
 ### Zugänglich
 
 Eine niedrige Einstiegsschwelle soll den Zugang zur vereinfachen. 
@@ -79,13 +80,13 @@ Aktuell wird dieser Effekt lediglich durch den Einsatz einer Physik Engine erzie
 
 ***
  
-# MVP
+### MVP
  * canvas separation
  * Brush Form/Farbe
  * Partikel Spray bei collision
  * Brush Größe ist abhängig von der Velocity
  * Bild aus Cam einbinden
 
-# Slogan
+### Slogan
 **Think inside the box or don't. I don't care. It's yours.**
 ***
