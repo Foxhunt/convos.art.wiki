@@ -15,7 +15,7 @@ Zu den Parametern gehören Form und Farbe des Pinsels, aktivieren/deaktivieren v
 Convos bedient sich einer Sidebar um dem Nutzer eine Schnittstelle anzubieten.
 Die Sidebar liegt über der Leinwand und lässt sich mit Hilfe eines einzelnen Buttons ein und ausklappen.
 
-[Bild]
+![sidebar](https://i.imgur.com/lzk1vZS.jpg)
 
 Für die implementation dient die UI-Laufzeitumgebung react.js. Die Kommunikation zwischen der Benutzeroberfläche und der Anwendung findet über das state management tool redux.js statt.
 
@@ -25,5 +25,5 @@ Kein Unterfunktionen haben zum Beispiel die Snapshot-, Record- oder Fullscreen F
 
 Funktionsgruppen wie Filter, Partikel oder Fill bieten dem Benutzer eine Auswahl an Unterfunktionen an. So kann zum beispiel jeder filter individuel ein- und ausgeschaltet werden. Oder mehrere quellen für Fill ausgewählt werden: Webcam, Image oder Farbton und Sättigung.
 
-[Bild]
+![convos_fill](https://i.imgur.com/LELt8HC.jpg)
 
